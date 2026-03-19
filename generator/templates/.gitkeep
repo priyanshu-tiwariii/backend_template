@@ -1,0 +1,3 @@
+// This directory is reserved for code-generator templates.
+// The generate-feature.ts script uses inline templates by default.
+// Place custom .hbs or .ejs templates here if you want to extend the generator.
